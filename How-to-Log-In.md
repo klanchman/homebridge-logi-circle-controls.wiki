@@ -14,18 +14,24 @@ Start the process in the terminal by running the command line tool. Then, open t
 
 ### Safari
 
-Log in like normal.
+Safari appears to no longer work for this process. Please use one of the other browsers listed here.
 
-<a href="https://github.com/klanchman/homebridge-logi-circle-controls/raw/320ac6ed860778a3403d3dc662a6514126de1e64/docs/images/wiki/login/02%20safari%20log%20in.jpg">
-  <img src="https://github.com/klanchman/homebridge-logi-circle-controls/blob/320ac6ed860778a3403d3dc662a6514126de1e64/docs/images/wiki/login/02%20safari%20log%20in.jpg" alt="Logging into Logitech in Safari" width="600">
-</a>
-<br><br>
+<details>
+  <summary>View the instructions anyway</summary>
 
-Once you're finished logging in, Safari will display an error. This is expected, and totally OK! Copy the entire URL from the address bar, and proceed to [the last step](#Return-to-the-Terminal).
+  Log in like normal.
 
-<a href="https://github.com/klanchman/homebridge-logi-circle-controls/raw/320ac6ed860778a3403d3dc662a6514126de1e64/docs/images/wiki/login/03%20safari%20get%20code.jpg">
-  <img src="https://github.com/klanchman/homebridge-logi-circle-controls/blob/320ac6ed860778a3403d3dc662a6514126de1e64/docs/images/wiki/login/03%20safari%20get%20code.jpg" alt="Safari address bar with redirect URL pointed out" width="600">
-</a>
+  <a href="https://github.com/klanchman/homebridge-logi-circle-controls/raw/320ac6ed860778a3403d3dc662a6514126de1e64/docs/images/wiki/login/02%20safari%20log%20in.jpg">
+    <img src="https://github.com/klanchman/homebridge-logi-circle-controls/blob/320ac6ed860778a3403d3dc662a6514126de1e64/docs/images/wiki/login/02%20safari%20log%20in.jpg" alt="Logging into Logitech in Safari" width="600">
+  </a>
+  <br><br>
+
+  Once you're finished logging in, Safari will display an error. This is expected, and totally OK! Copy the entire URL from the address bar, and proceed to [the last step](#Return-to-the-Terminal).
+
+  <a href="https://github.com/klanchman/homebridge-logi-circle-controls/raw/320ac6ed860778a3403d3dc662a6514126de1e64/docs/images/wiki/login/03%20safari%20get%20code.jpg">
+    <img src="https://github.com/klanchman/homebridge-logi-circle-controls/blob/320ac6ed860778a3403d3dc662a6514126de1e64/docs/images/wiki/login/03%20safari%20get%20code.jpg" alt="Safari address bar with redirect URL pointed out" width="600">
+  </a>
+</details>
 
 ### Firefox
 
